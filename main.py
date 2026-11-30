@@ -33,4 +33,6 @@ def main():
 
 if __name__ == "__main__":
     main()
-    
+    python UG.py
+    python UG.py
+    python UG.py
